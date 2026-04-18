@@ -7,8 +7,7 @@ export default function Home() {
         hi, i&apos;m <span className="italic-serif">johnny</span>
       </h1>
       <p className="mt-6 text-lg" style={{ color: "var(--color-muted)" }}>
-        founder, recovering operator, currently figuring out what&apos;s next.
-        this is where i keep what i&apos;m working on.
+        sold clutch prep to pearson in 2022. this is where i keep some of the things i&apos;m working on.
       </p>
 
       <div className="mt-16 space-y-8">

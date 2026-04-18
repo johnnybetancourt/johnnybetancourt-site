@@ -32,7 +32,13 @@ export default function RootLayout({
           </header>
           <main className="flex-1">{children}</main>
           <footer className="mt-24 pt-6 border-t border-black/10 text-sm" style={{ color: "var(--color-muted)" }}>
-            <p>johnny betancourt · iamjohnnybetancourt@gmail.com</p>
+            <div className="flex flex-wrap gap-x-4 gap-y-2">
+              <span>johnny betancourt</span>
+              <a href="mailto:iamjohnnybetancourt@gmail.com" className="inline-link">email</a>
+              <a href="https://x.com/jony_bee" target="_blank" rel="noopener noreferrer" className="inline-link">x</a>
+              <a href="https://www.instagram.com/jony_bee/" target="_blank" rel="noopener noreferrer" className="inline-link">instagram</a>
+              <a href="https://www.linkedin.com/in/johnnybetancourt/" target="_blank" rel="noopener noreferrer" className="inline-link">linkedin</a>
+            </div>
           </footer>
         </div>
       </body>
